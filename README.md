@@ -174,6 +174,8 @@ A busca cobre todos os times e canais citados na política (`recursos_conhecidos
 
 **Por que não depende do modelo:** o e-mail usado na remoção vem do cadastro da pessoa no diretório, e não do texto. Toda chamada leva esse e-mail, então o acesso de outra pessoa não é tocado.
 
+Um limite honesto: só é possível desligar quem está ativo no diretório. O diretório é somente leitura, então uma pessoa admitida pela própria esteira não entra nele. O desligamento dela volta como pergunta ao RH e nada é revogado até o cadastro do diretório incluir a pessoa.
+
 ## Como rodar
 
 ### Pré-requisitos
